@@ -11,12 +11,12 @@ a Testnet While I Slept", a 30-second faceless Short.
 
 ## The formula
 
-The entry text is 276 characters, inside the gate's 1–280 range:
+The entry text is 279 characters, inside the gate's 1–280 range:
 
 > 0-2s alarm 6:00, wallet up; VO 'I slept, AI farmed.' Loop: how much?
-> CAP word-by-word bold, yellow $/times, low. 2-9 2:00/3:30/5:00 1 line;
-> 9-18 1 fail re-hooks; 18-26 balance; 26-30 'Tomorrow: sell?' loop.
-> TOOLS GPT/11Labs/CapCut 1080x1920/30fps. Same locks, new night, new Q
+> CAP word-sync bold, yellow $/times, low. 2-9 2:00/3:30/5:00 1 line;
+> 9-18 1 bad trade re-hooks; 18-26 final balance; 26-30 'Tomorrow: sell?' loop.
+> TOOLS GPT/11Labs/CapCut 1080x1920/30fps. Same locks, new night/Q
 
 - **Hook lock (0–2s):** the opening frame is a phone alarm at 06:00
   over a wallet balance that moved overnight; the first spoken line is
@@ -25,8 +25,8 @@ The entry text is 276 characters, inside the gate's 1–280 range:
   and times highlighted in yellow (they are the proof numbers), placed
   low on the frame.
 - **Retention lock:** 2–9s the agent's 02:00 / 03:30 / 05:00 moves, one
-  line each; 9–18s the one thing that went wrong, which re-hooks the
-  viewer; 18–26s the balance now; 26–30s "Tomorrow: sell?" — an ending
+  line each; 9–18s the one bad trade, which re-hooks the
+  viewer; 18–26s the final balance; 26–30s "Tomorrow: sell?" — an ending
   that loops back into the next Short's question.
 - **Tool chain:** ChatGPT for the script, ElevenLabs for the voice,
   CapCut for captions and the cut, 1080×1920 at 30 fps.
@@ -41,7 +41,7 @@ The entry text is 276 characters, inside the gate's 1–280 range:
 python3 main.py
 ```
 
-The program writes the 276-character formula to `/output/entry.txt`.
+The program writes the 279-character formula to `/output/entry.txt`.
 
 ## About this entry
 

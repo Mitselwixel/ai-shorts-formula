@@ -1,17 +1,17 @@
 #!/usr/bin/env python3
 """Best AI Shorts Formula entry.
 
-Writes the formula (276 characters, inside the gate's 1-280 range) to
+Writes the formula (279 characters, inside the gate's 1-280 range) to
 /output/entry.txt and nowhere else. Stdlib only, no network, no input.
 """
 import os
 
 FORMULA = (
     "0-2s alarm 6:00, wallet up; VO 'I slept, AI farmed.' Loop: how much? "
-    "CAP word-by-word bold, yellow $/times, low. "
-    "2-9 2:00/3:30/5:00 1 line; 9-18 1 fail re-hooks; 18-26 balance; "
+    "CAP word-sync bold, yellow $/times, low. "
+    "2-9 2:00/3:30/5:00 1 line; 9-18 1 bad trade re-hooks; 18-26 final balance; "
     "26-30 'Tomorrow: sell?' loop. "
-    "TOOLS GPT/11Labs/CapCut 1080x1920/30fps. Same locks, new night, new Q"
+    "TOOLS GPT/11Labs/CapCut 1080x1920/30fps. Same locks, new night/Q"
 )
 
 
